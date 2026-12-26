@@ -1,0 +1,49 @@
+@font-face{font-family:'Alexandria';font-style:normal;font-weight:600 700;font-display:swap;src:url('/fonts/alex-700-ar.woff2') format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:'Alexandria';font-style:normal;font-weight:600 700;font-display:swap;src:url('/fonts/alex-700-lat.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Plex';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/plex-400-ar.woff2') format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:'Plex';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/plex-400-lat.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Plex';font-style:normal;font-weight:500;font-display:swap;src:url('/fonts/plex-500-ar.woff2') format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:'Plex';font-style:normal;font-weight:500;font-display:swap;src:url('/fonts/plex-500-lat.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Instrument Serif';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/inst-400-lat.woff2') format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+:root{
+  --c-brand:#0F5A4F;
+  --c-brand-deep:#0A332E;
+  --c-gold:#B8862F;
+  --c-paper:#F7F4ED;
+  --c-surface:#FFFDF9;
+  --c-ink:#15140F;
+  --c-ink-2:#3E3A32;
+  --c-ink-3:#5E594F;
+  --c-line:rgba(21,20,15,0.12);
+  --c-line-2:rgba(21,20,15,0.06);
+  --fs-1:13px;
+  --fs-2:14px;
+  --fs-3:16px;
+  --fs-4:18px;
+  --fs-5:clamp(20px, 2.2vw, 24px);
+  --fs-6:clamp(26px, 3.4vw, 34px);
+  --fs-7:clamp(32px, 4.6vw, 52px);
+  --sp-1:4px;
+  --sp-2:8px;
+  --sp-3:12px;
+  --sp-4:16px;
+  --sp-5:24px;
+  --sp-6:32px;
+  --sp-7:48px;
+  --sp-8:64px;
+  --sp-9:96px;
+  --sp-10:128px;
+  --r-1:10px;
+  --r-2:16px;
+  --r-3:999px;
+  --sh-1:0 1px 2px rgba(21,20,15,.05), 0 8px 20px -14px rgba(21,20,15,.18);
+  --sh-2:0 2px 4px rgba(21,20,15,.05), 0 24px 48px -28px rgba(21,20,15,.28);
+  --dur-1:160ms;
+  --dur-2:240ms;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --w-page:71rem;
+  --tap:44px;
+  --bw:1px;
+  --bw-2:2px;
+  --gutter:clamp(20px, 5vw, 48px);
+}
