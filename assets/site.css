@@ -275,3 +275,13 @@ button{font:inherit;color:inherit}
 .syscard__foot{padding-block-start:var(--sp-4);margin-block-start:var(--sp-4);border-block-start:var(--bw) solid var(--c-line-2)}
 .grid-sys{grid-template-columns:repeat(auto-fill,minmax(23rem,1fr))}
 [hidden]{display:none !important}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:var(--sp-4);grid-template-columns:repeat(auto-fill,minmax(15rem,1fr))}
+.step{background:var(--c-surface);border:var(--bw) solid var(--c-line);border-radius:var(--r-2);padding:var(--sp-5);display:flex;flex-direction:column;gap:var(--sp-2)}
+.step__n{font-family:'Instrument Serif',Georgia,serif;font-size:var(--fs-5);color:var(--c-gold);line-height:1}
+.step b{font-family:'Alexandria',sans-serif;font-size:var(--fs-4)}
+.step span{font-size:var(--fs-2);color:var(--c-ink-3)}
+.steps--wide{grid-template-columns:1fr}
+.step--wide{flex-direction:row;gap:var(--sp-4);align-items:flex-start}
+.step--wide p{margin-block-start:var(--sp-2);font-size:var(--fs-3);color:var(--c-ink-2)}
+.table--price td.price-cell{font-family:'Alexandria',sans-serif;color:var(--c-ink);white-space:nowrap}
+.phone-cap{position:static;transform:none;display:block;margin-block-start:var(--sp-3);text-align:center;box-shadow:none;background:transparent;border:0;color:var(--c-ink-3)}

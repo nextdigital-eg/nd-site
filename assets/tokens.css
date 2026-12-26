@@ -6,10 +6,10 @@
 @font-face{font-family:'Plex';font-style:normal;font-weight:500;font-display:swap;src:url('/fonts/plex-500-lat.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
 @font-face{font-family:'Instrument Serif';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/inst-400-lat.woff2') format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
 :root{
-  --c-brand:#0F5A4F;
-  --c-brand-deep:#0A332E;
+  --c-brand:#14284B;
+  --c-brand-deep:#0B1830;
   --c-gold:#B8862F;
-  --c-paper:#F7F4ED;
+  --c-paper:#F7F5F0;
   --c-surface:#FFFDF9;
   --c-ink:#15140F;
   --c-ink-2:#3E3A32;
