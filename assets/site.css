@@ -336,3 +336,7 @@ button{font:inherit;color:inherit}
 }
 
 .pcard__media::after{content:"";position:absolute;inset-inline:0;inset-block-end:0;height:26%;pointer-events:none;background:linear-gradient(to bottom,rgba(0,0,0,0),color-mix(in srgb,var(--c-brand) 5%,var(--c-paper)))}
+
+.step__title .step__n{font-size:var(--fs-5);color:color-mix(in srgb,var(--c-gold) 65%,var(--c-ink));margin-inline-end:var(--sp-1)}
+.step--wide{flex-direction:column;gap:0}
+.app-note{margin-block-start:var(--sp-4);padding:var(--sp-3) var(--sp-4);border-radius:var(--r-1);background:color-mix(in srgb,var(--c-gold) 8%,var(--c-paper));border:var(--bw) solid color-mix(in srgb,var(--c-gold) 28%,transparent);font-size:var(--fs-2);color:var(--c-ink-2);max-width:70ch}
